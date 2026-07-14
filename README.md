@@ -1,58 +1,69 @@
-## Hi there 👋
-
-<!--
-**dangquangkha/dangquangkha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi there, I'm Đặng Quang Khải 👋
-
-<!-- Hiệu ứng gõ chữ (Typing SVG) -->
+<!-- Header lượn sóng động -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=276DC3&width=435&lines=Aspiring+Game+Designer;AI+Specialist;Java+%7C+Python;Welcome+to+my+profile!" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:276DC3,100:FF007A&height=220&section=header&text=Hi%20there,%20I'm%20Khai!%20%F0%9F%91%8B&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Game%20Designer%20%E2%80%A2%20AI%20Specialist&descAlignY=55&descAlign=50" alt="Header" />
+</div>
+
+<!-- Hiệu ứng gõ chữ Neon -->
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F0FF;FF007A;A200FF&center=true&vCenter=true&width=600&lines=🎮+Aspiring+Game+Designer;🤖+Humanoid+Robotics+AI;🧩+Logic+%26+Puzzle+Game+Lover;✨+Welcome+to+my+creative+space!" alt="Typing SVG" />
+</div>
+
+<!-- Thanh phân cách Gradient -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="80%" />
 </div>
 
 <br/>
 
-### 👨‍💻 Về bản thân tôi (# Introduction)
-- 🎓 Là sinh viên năm cuối Kỹ thuật Phần mềm (chuyên ngành hẹp **Artificial Intelligence**) tại **Đại học FPT**.
-- 💻 Đam mê và đang trên hành trình theo đuổi lĩnh vực **Game Design**, đặc biệt là các thể loại game giải đố (puzzle) và logic.
-- 🤖 Từng có kinh nghiệm thực tập phát triển thuật toán di chuyển và logic hành vi cho **Robot hình người** (Humanoid Robotics AI).
-- 🛠 Kỹ năng chính của tôi bao gồm: **Java, Python**, tư duy toán học thuật toán, thiết kế AI cho NPC (dựa trên State Machine/Behavior Tree) và thiết kế UX/UI.
-- 🎯 Hiện tại, tôi đang tìm kiếm cơ hội thực tập vị trí **Intern Game Designer** để áp dụng tư duy logic hệ thống, kiến thức cân bằng game (gameplay balancing) và phát triển tính năng vào thực tế.
-- 📫 Cách tốt nhất để liên hệ với tôi: **dangquangkhai261104@gmail.com**
+### 🚀 Về bản thân tôi (# Who_Am_I)
+Là một người mang năng lượng tích cực và luôn bị cuốn hút bởi những hệ thống logic phức tạp! Tôi kết hợp giữa **tư duy thuật toán của một kỹ sư AI** và **góc nhìn thẩm mỹ của một Designer** để kiến tạo nên những trải nghiệm game hấp dẫn.
 
----
+- 🎓 **Học vấn:** Sinh viên năm cuối chuyên ngành Kỹ thuật Phần mềm (**Artificial Intelligence**) tại Đại học FPT.
+- 🎮 **Đam mê:** Thiết kế Game Design, đặc biệt là các dòng game giải đố (Puzzle) và logic.
+- 🤖 **Trải nghiệm độc đáo:** Từng lập trình thuật toán di chuyển và logic hành vi (State Machine/Behavior Tree) cho **Robot hình người**.
+- 🎯 **Mục tiêu:** Trở thành **Intern Game Designer**, nơi tôi có thể thổi hồn vào NPC, cân bằng gameplay và tạo ra những giao diện UX/UI mượt mà nhất.
+- 📫 **Kết nối với tôi:** [dangquangkhai261104@gmail.com](mailto:dangquangkhai261104@gmail.com)
 
-### 🛠️ Tech Stack & Tools
-*Ngôn ngữ & Game Engine:*<br/>
-<p align="left">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua (Love2D)" />
-  <img src="https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine" alt="Godot 4.2" />
-</p>
+<br/>
 
-*Công cụ quản lý & Môi trường:*<br/>
-<p align="left">
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
+### 🛠️ Vũ khí sáng tạo (# Tech_Stack)
+*Giao diện icon đồng bộ thể hiện sự tỉ mỉ của một Designer:*
 
----
-
-### 📊 GitHub Stats (Tự động cập nhật)
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dangquangkha&layout=compact&theme=vision-friendly-dark" alt="Top Langs" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=dangquangkha&show_icons=true&theme=vision-friendly-dark&count_private=true" alt="GitHub Stats" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,python,lua,godot,git,github,vscode,docker&theme=dark&perline=8" alt="Tech Stack" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Thanh phân cách Gradient -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="80%" />
+</div>
+
+<br/>
+
+### 📊 Dấu ấn lập trình (# GitHub_Stats)
+*Các chỉ số được cập nhật theo thời gian thực (Real-time)*
+
+<div align="center">
+  <!-- Thẻ thống kê chung với theme tokyonight -->
+  <img src="https://github-readme-stats.vercel.app/api?username=dangquangkha&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats" width="48%" />
+  <!-- Thẻ ngôn ngữ top đầu -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dangquangkha&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" width="48%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Thẻ Streak (Chuỗi ngày code liên tục) cực kỳ năng lượng -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dangquangkha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="50" alt="Gaming Emoji" />
+  <p><i>"Designing rules, balancing chaos, and building fun."</i></p>
 </div>
